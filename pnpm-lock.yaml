@@ -7,23 +7,6 @@ settings:
 importers:
 
   .:
-<<<<<<< HEAD
-    devDependencies:
-      baseline-browser-mapping:
-        specifier: ^2.10.19
-        version: 2.10.19
-
-packages:
-
-  baseline-browser-mapping@2.10.19:
-    resolution: {integrity: sha512-qCkNLi2sfBOn8XhZQ0FXsT1Ki/Yo5P90hrkRamVFRS7/KV9hpfA4HkoWNU152+8w0zPjnxo5psx5NL3PSGgv5g==}
-    engines: {node: '>=6.0.0'}
-    hasBin: true
-
-snapshots:
-
-  baseline-browser-mapping@2.10.19: {}
-=======
     dependencies:
       '@heroicons/react':
         specifier: ^2.2.0
@@ -2026,4 +2009,3 @@ snapshots:
   yaml@2.8.1: {}
 
   zod@3.25.76: {}
->>>>>>> 827478f5e59aca2af5242b2c78474fc46bebbcbe

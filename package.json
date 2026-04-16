@@ -1,9 +1,4 @@
 {
-<<<<<<< HEAD
-	"devDependencies": {
-		"baseline-browser-mapping": "^2.10.19"
-	}
-=======
   "private": true,
   "scripts": {
     "build": "next build",
@@ -39,5 +34,4 @@
       "sharp"
     ]
   }
->>>>>>> 827478f5e59aca2af5242b2c78474fc46bebbcbe
 }
